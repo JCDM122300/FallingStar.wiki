@@ -18,6 +18,9 @@ The focus of this project was writing as a whole since I have never really worke
 
 **J**: Open Quest Log
 
+## Download Link
+https://drive.google.com/file/d/1Bawm5Z6K-Cq-JNZKa_Vvjo4nqDbsAymT/view?usp=share_link
+
 ## Credits
 [Lowpoly Environment - Nature Pack Free](https://assetstore.unity.com/packages/3d/environments/lowpoly-environment-nature-pack-free-187052) by Polytope Studio
 
