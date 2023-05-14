@@ -5,6 +5,8 @@ Renegade Roundup (Codenamed Falling Star) is a short story driven immersive proj
 The focus of this project was writing as a whole since I have never really worked on making a story driven game with a line of quests that connect everything together before. With that came with learning a whole new dialogue system that I have also never used before. It all came with ease, however, as creating dynamic dialogue and even making a fetch quest was a must in order to get an idea of what exactly I wanted to do story-wise and how I wanted to do it. With the dynamic dialogue for example, I wanted to have one or two NPCs change what they had to say to you depending on the active quest and including that was actually a bit more simple than I thought thanks to the Pixel Crushers Dialogue System that I used. Having something like that made the small little world that I created feel a bit more alive and less static. 
 
 ![](https://github.com/JCDM122300/FallingStar/blob/main/RRWikiImage.png)
+## Youtube Video Walkthrough
+[Here is the YT vid walkthrough](https://youtu.be/pdp_EYIk4aw) of the game. I recommend trying the game first if you want to before watching it since it basically goes over all the story beats that I have included.
 ## Controls
 **WASD**-Move
 
@@ -24,3 +26,5 @@ The focus of this project was writing as a whole since I have never really worke
 [Dialogue System](https://www.pixelcrushers.com/dialogue-system/) by Pixel Crushers
 
 Music: [Waterworld](https://freemusicarchive.org/music/kathrin-klimek/relax-music-new-masterpieces/waterworld/) by Katherine Klimek [Licensed under the Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/legalcode) 
+
+[Cinemachine](https://unity.com/unity/features/editor/art-and-design/cinemachine) created by Unity
